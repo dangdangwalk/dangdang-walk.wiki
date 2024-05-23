@@ -11,11 +11,11 @@
 
 |이름|포지션|Github|
 |------|------|------|
-|이길영|FrontEnd|https://github.com/ninthsun91|
-|이준형|FrontEnd|https://github.com/Monggle88|
-|이민철|FrontEnd|https://github.com/JangKroed|
+|이길영|FrontEnd|https://github.com/supremgy/|
+|이준형|FrontEnd|https://github.com/goddls123|
+|이민철|FrontEnd|https://github.com/autroshot|
 |조안나|BackEnd|https://github.com/opehn|
-|황재경|BackEnd|https://github.com/JangKroed|
+|황재경|BackEnd|https://github.com/do0ori|
 |안지환|BackEnd|https://github.com/jihwooon|
 
 

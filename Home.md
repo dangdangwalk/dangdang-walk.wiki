@@ -328,12 +328,12 @@
 
 # 팀원
 
-|이름|포지션|@ Email|Github|
+|이름|포지션|Github|
 |------|------|------|------|
-|이길영|FrontEnd|ninthsun91@gmail.com|https://github.com/ninthsun91|
-|이준형|FrontEnd|fmonggle88@gmail.com|https://github.com/Monggle88|
-|이민철|FrontEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
-|조안나|BackEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
-|황재경|BackEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
-|안지환|BackEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
+|이길영|FrontEnd|https://github.com/ninthsun91|
+|이준형|FrontEnd|https://github.com/Monggle88|
+|이민철|FrontEnd|https://github.com/JangKroed|
+|조안나|BackEnd|https://github.com/JangKroed|
+|황재경|BackEnd|https://github.com/JangKroed|
+|안지환|BackEnd|https://github.com/jihwooon|
 

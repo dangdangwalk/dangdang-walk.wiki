@@ -64,61 +64,21 @@
 ✅ 해결 방안
 ```
 
-
-
-<h5 align="center">스레드풀 작동 플로우</h5>
-
 <br>
 
 ### 배포 환경에서 Cookie 사용하기
+```
+💥 문제 상황
 
-      - 요구사항: 2:2 혹은 3:3 플레이어 간 실시간 대전 및 관전
-      - 초기 구현: 턴제 전투 방식에서 착안하고,
-                  서버 연산 부담을 줄이기 위해 입력 결과를 모아서 처리
-                  
-
-![image](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/2eb545a1-b471-433f-91a9-37e634dee776/Untitled.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAT73L2G45EIPT3X45%2F20221223%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20221223T112958Z&X-Amz-Expires=86400&X-Amz-Signature=33ae077c6169c36dab8f893396a0a42f0e7e0b72813dc7ac0abac6d955bae351&X-Amz-SignedHeaders=host&response-content-disposition=filename%3D%22Untitled.png%22&x-id=GetObject)
-
-<h5 align="center">초기대전플로우</h5>
-
-
-      - 문제: 실시간이라는 요구사항에 맞지 않으며, 소켓의 장점을 활용하고 있지 못함
-      - 해결: 워커스레드와 레디스를 사용해 전투 상황을 캐싱하고 집계하여
-              플레이어 순서에 상관없이 자유롭게 전투 입력을 받고 언제든 실황을 알 수 있음
-
-
-![image](https://postfiles.pstatic.net/MjAyMjEyMTZfMTEg/MDAxNjcxMTQyOTEzMTA3.gi7OqhKaJcS6K4d1Qz7ovHx4pyo2Jfc8DNJ1BQgOLQAg.76-wELZWVAf9V0lh4kVPConKwN5O955tmuUyfZoap8cg.PNG.celloman1929/image.png?type=w773)
-
-<h5 align="center">최종대전플로우</h5>
-
+✅ 해결 방안
+```
 <br>
-
 ### 로그인 상태 관리 캐싱 문제
+```
+💥 문제 상황
 
-![image](https://blog.kakaocdn.net/dn/bz6gKh/btrTtk5MUOV/4dBlgiFUqqv0zKqgkK3qK1/img.png)
-
-<h5 align="center">적용 예시</h5>
-
-
-      -  문제: 서버에서 처리된 경과를 수시로 클라이언트에 송신해줘야 하기 때문에
-               양방향 소켓 통신을 하부 마이크로서비스까지 지속 유지해야할 필요성
-
-      -  1) 첫번째 시도
-            클라이언트 <> 메인서버만 웹소캣으로 두고, 요청 처리는 api로 각각의 마이크로서비스에 분배.
-            단, 1요청 1응답이라는 API 한계가 있으며, 이를 극복하려면 메인 서버 단의 로직이 복잡해진다.
-            따라서, 수동적인 요청-응답에서 벗어나기 위한 다른 방법이 필요하다
-
-      -  2) 두번째 시도
-            로컬에서 레디스로 이전된 소캣 어댑터를 통해 소캣 통신을 중계할 수 있는 기능을 구현하려했으나 
-            실패했고 참고할 레퍼런스가 충분하지 않아 기술적으로 가능한지 의문
-      
-      -  2) 세번째 시도
-            절충안으로 REST와 Socket.io를 혼용하는 방식으로 하되, Socket Adapter의 부가적인 기능인 
-            Emitter를 사용하여 비소켓서버에서 클라이언트로의 자율적인 통신 해결.
-            이를 통해, 멀티 스레드를 도입하면서 워커 스레드에 소캣 객체를 전달하지 못해 워커 스레드에서 
-            처리되는 과정을 전투로그로 클라이언트에 출력하지 못하던 문제도 함께 해결
-                       
-
+✅ 해결 방안
+```
 <br>
 
 ### 🔹 Load Balancing과 Socket Session

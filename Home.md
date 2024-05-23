@@ -1,7 +1,3 @@
-
-![image](https://blog.kakaocdn.net/dn/vWLJL/btrUtF196jG/Pg4VPuoKuhvP1mvL1SrRJ1/img.png)
-![image](https://blog.kakaocdn.net/dn/ltg7j/btrTzkSklWF/2x1jgJvjDp2ZixZk3yaVj1/img.png)
-
 <h3 align="center"> Node.js의 장점인 동시I/O를 강조하기위한 텍스트형 온라인웹게임입니다. </h2>
 <h3 align="center">동시접속자 기본 1000명 이상, 최대 5천명까지의 트래픽을 처리할 수 있습니다. </h3>
 
@@ -334,7 +330,10 @@
 
 |이름|포지션|@ Email|Github|
 |------|------|------|------|
-|김세욱|BackEnd|ninthsun91@gmail.com|https://github.com/ninthsun91|
-|왕준혁|BackEnd|fmonggle88@gmail.com|https://github.com/Monggle88|
-|장용호|BackEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
+|이길영|FrontEnd|ninthsun91@gmail.com|https://github.com/ninthsun91|
+|이준형|FrontEnd|fmonggle88@gmail.com|https://github.com/Monggle88|
+|이민철|FrontEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
+|조안나|BackEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
+|황재경|BackEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
+|안지환|BackEnd|didlsdydgh@gmail.com|https://github.com/JangKroed|
 

@@ -26,7 +26,7 @@
     - 전투 로그 등 서버의 처리 경과를 수시로 출력해야하기 때문에
       서버가 능동적으로 통신을 할 수 있는 웹소켓 기반의 서버 구축
     - 쉬운 WS 구현 및 자체적인 테스트 환경 제공하는 Socket.io
-2. Microservice
+2. Auth 인증/인가
     - 트래픽이 몰리는 서버의 부분만 유연하게 스케일링하기 위해 Microservice 도입
     - EKS&K8S vs EC2&ASG
     - 프로젝트 기간의 시간적 한계로 EC2 인스턴스 단위의 오토스케일링 적용
@@ -46,8 +46,6 @@
 
 <br><br>
 
-
-
 # 기술스택
 ![기술스택](https://github.com/jihwooon/dangdang-walk/assets/68071599/ed253a68-0050-4589-8e58-125c09cd3d12)
 
@@ -59,20 +57,11 @@
 <br><br><br>
 # **기술적인 도전 및 트러블 슈팅**
 
-### 🔹 Worker Threads를 활용하여 방치형 자동 전투 구현 
+### Docker Multi-stage 빌드 최적화 하기
+- 💥 문제 상황
 
-![image](https://postfiles.pstatic.net/MjAyMjEyMTZfMjkg/MDAxNjcxMTQzNzgzMjAx.B5MX2yOHDvskf11yVLHa7OfosmWK8H4zggTw2dckReIg.PVA06fE86dN83Jo3e4jDdbRaT-5eE5TqLnJtz8YOCR0g.PNG.celloman1929/image.png?type=w773)
-<h5 align="center">PVP대전 플로우(좌), 던전 자동사냥 플로우(우)</h5>
+- ✅ 해결 방안
 
-      -  문제:  개발초기 자동전투 실행 중 다른 동시접속자의 통신에 장애가 발생하는 것을 확인
-                서버가 연산 중 블로킹이 발생하여 다른 IO요청이 방해 받는 것으로 추정하였고,
-                게임이라는 서비스 특성상 CPU 연산 처리가 중요하기 때문에 멀티스레드 도입 결정
-
-      -  해결: Worker Thread를 사용하여 I/O처리를 제외한 연산을 이관하여 관리하는 방법으로 해결
-              워커스레드&이벤트로 스레드풀 구성
-              
-
-![image](https://postfiles.pstatic.net/MjAyMjEyMTZfMjUy/MDAxNjcxMTQyODc0NTQ2.ZR2teXq_JifVi3job_tQp1DM-AsPFof6bTEczJP1E1cg._0x2zPVcWslINofWodWTthmWk9-4XxaNLju1OLAOOLog.PNG.celloman1929/%EC%9B%8C%EC%BB%A4%ED%92%80.png?type=w773)
 
 <h5 align="center">스레드풀 작동 플로우</h5>
 

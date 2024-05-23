@@ -53,7 +53,10 @@
 
 <br><br><br>
 
+# ERD
+<img width="1143" alt="ERD" src="https://github.com/jihwooon/dangdang-walk/assets/68071599/fd0fa903-af82-422d-98d6-33bce77e276d">
 
+<br><br><br>
 # 💡 **기술적인 도전 및 트러블 슈팅**
 
 ### 🔹 Worker Threads를 활용하여 방치형 자동 전투 구현 
@@ -309,9 +312,4 @@
 
 <br><br><br>
 
-
-# ERD
-<img width="1143" alt="ERD" src="https://github.com/jihwooon/dangdang-walk/assets/68071599/fd0fa903-af82-422d-98d6-33bce77e276d">
-
-<br><br><br>
 

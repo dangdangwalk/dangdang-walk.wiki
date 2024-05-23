@@ -2,7 +2,7 @@
   <img src="https://github.com/jihwooon/dangdang-walk/assets/68071599/0426836a-8b79-453d-b57e-6dcc1d23f8d6">
 </p>
 
-<p align="center"> 견주와 반려견이 함께 산책을 통해 건강을 관리하자 “DangDangWalk App”​입니다. <p/>
+<p align="center"> 견주와 반려견이 함께 산책을 통해 건강을 관리하자 **“DangDangWalk App”**​입니다. <p/>
 <br><br>
 
 # 🌟 **프로젝트 소개**

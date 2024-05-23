@@ -1,21 +1,22 @@
-<h3 align="center"> Node.js의 장점인 동시I/O를 강조하기위한 텍스트형 온라인웹게임입니다. </h2>
-<h3 align="center">동시접속자 기본 1000명 이상, 최대 5천명까지의 트래픽을 처리할 수 있습니다. </h3>
-
-![image](https://postfiles.pstatic.net/MjAyMjEyMTZfMjgy/MDAxNjcxMTQ0Mzg4OTUw.hnqNNxWEtavH54M6zXUyIU5nBDOXuL5XSU7tUjnZGRog.wtckPYC01WFAwKuPbyKjsvMci0zMqwJS9JsWqGPZM6og.PNG.celloman1929/image.png?type=w773)
-
-![image](https://postfiles.pstatic.net/MjAyMjEyMTZfMTQg/MDAxNjcxMTQ0MzQ3Nzg4.XnZ0I2BE1hIYvpivtFmXnyhQFO4qXfziIwsX3XH8hCQg.5UO4CboFGEueLAm2aYVewTPWqEPEeLsxtkQuVVzz_msg.PNG.celloman1929/image.png?type=w773)
-
-<h3 align="center"> 자동전투와 3vs3 플레이어 대전 </h2>
-
+<p align="center">
+  <img src="https://github.com/jihwooon/dangdang-walk/assets/68071599/0426836a-8b79-453d-b57e-6dcc1d23f8d6">
+</p>
+<h3 align="center"> 견주와 반려견이 함께 산책을 통해 건강을 관리하자 “DangDangWalk App”​입니다. </h2>
 <br><br>
 
-# 💡 **프로젝트 소개**
+# 🌟 **프로젝트 소개**
 
-### 팀 노션
-팀 워크스페이스 바로가기 <br>
-👉🏻 **[[Notion]](https://loving-skipjack-9c0.notion.site/TEAM-MUD-7c0b6eafff5042dc8520f0bc073f8f19)**
+### 구성원
 
-<br>
+|이름|포지션|Github|
+|------|------|------|
+|이길영|FrontEnd|https://github.com/ninthsun91|
+|이준형|FrontEnd|https://github.com/Monggle88|
+|이민철|FrontEnd|https://github.com/JangKroed|
+|조안나|BackEnd|https://github.com/opehn|
+|황재경|BackEnd|https://github.com/JangKroed|
+|안지환|BackEnd|https://github.com/jihwooon|
+
 
 ### 핵심 키워드
 
@@ -34,32 +35,20 @@
       해당 작업들에 트래픽이 치중되는 상황이 예상
     - 따라서 멀티스레드 환경을 구성하여 메인 스레드에서는 IO처리에만 집중하고,
       전투연산 등의 작업은 Worker Thread에 할당하여 처리 
-
-<br>
-
-### 사용한 데이터
-
-- 약 1만 건의 유저 데이터
-
-
 <br><br>
+
 
 
 # 아키텍쳐
-![image](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FrDP1l%2FbtrTjGHUE0T%2FBulzP6tGktKcRyHv6Isl80%2Fimg.jpg)
+
+![아키텍처](https://github.com/jihwooon/dangdang-walk/assets/68071599/96568db5-1ea5-4f4d-a2df-b5eaa432a250)
 
 <br><br>
 
 
-# 기술스택
-|분류|기술|
-| :-: |:- |
-|Language|<img src="https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript&logoColor=white"> <img src="https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript&logoColor=white">|
-|Framework|<img src="https://img.shields.io/badge/nodejs-green?style=for-the-badge&logo=node.js&logoColor=white"> <img src="https://img.shields.io/badge/express-yellow?style=for-the-badge&logo=express&logoColor=white"> <img src="https://img.shields.io/badge/socketio-black?style=for-the-badge&logo=socket.io&logoColor=white">|
-|DB|<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=MySQL&logoColor=white"> <img src="https://img.shields.io/badge/sequelize-blue?style=for-the-badge&logo=sequelize&logoColor=white"> <img src="https://img.shields.io/badge/redis-B71C1C?style=for-the-badge&logo=redis&logoColor=white">|
-|Server|<img src="https://img.shields.io/badge/aws ec2-232F3E?style=for-the-badge&logo=AmazonAWS&logoColor=white"> <img src="https://img.shields.io/badge/aws%20asg-yellow?style=for-the-badge&logo=AmazonAWS&logoColor=white"> <img src="https://img.shields.io/badge/aws%20elb-ff6600?style=for-the-badge&logo=AmazonAWS&logoColor=white"> <img src="https://img.shields.io/badge/nginx-green?style=for-the-badge&logo=nginx&logoColor=white">|
-|DevOps|<img src="https://img.shields.io/badge/docker-0066ff?style=for-the-badge&logo=docker&logoColor=white"> <img src="https://img.shields.io/badge/docker%20compose-0099ff?style=for-the-badge&logo=docker_compose&logoColor=white">  <img src="https://img.shields.io/badge/aws%20cloud%20watch-000000?style=for-the-badge&logo=AmazonAWS&logoColor=white">|
 
+# 기술스택
+![기술스택](https://github.com/jihwooon/dangdang-walk/assets/68071599/ed253a68-0050-4589-8e58-125c09cd3d12)
 
 <br><br><br>
 
@@ -324,16 +313,4 @@
 ![image](https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FLQM3y%2FbtrTmYuuoFa%2FofPvJOnd27c03eGDHviBQk%2Fimg.png)
 
 <br><br><br>
-
-
-# 팀원
-
-|이름|포지션|Github|
-|------|------|------|------|
-|이길영|FrontEnd|https://github.com/ninthsun91|
-|이준형|FrontEnd|https://github.com/Monggle88|
-|이민철|FrontEnd|https://github.com/JangKroed|
-|조안나|BackEnd|https://github.com/JangKroed|
-|황재경|BackEnd|https://github.com/JangKroed|
-|안지환|BackEnd|https://github.com/jihwooon|
 

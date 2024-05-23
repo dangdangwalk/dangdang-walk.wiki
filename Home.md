@@ -90,7 +90,7 @@
 
 <br>
 
-### 🔹 Socket.io 기반 MSA 구현
+### 로그인 상태 관리 캐싱 문제
 
 ![image](https://blog.kakaocdn.net/dn/bz6gKh/btrTtk5MUOV/4dBlgiFUqqv0zKqgkK3qK1/img.png)
 

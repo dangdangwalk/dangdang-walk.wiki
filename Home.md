@@ -5,7 +5,7 @@
 <p align="center"> 견주와 반려견이 함께 산책을 통해 건강을 관리하자 “DangDangWalk App” ​입니다. <p/>
 <br><br>
 
-# 🌟 **프로젝트 소개**
+# **프로젝트 소개**
 
 ### 구성원
 
@@ -57,7 +57,7 @@
 <img width="1143" alt="ERD" src="https://github.com/jihwooon/dangdang-walk/assets/68071599/fd0fa903-af82-422d-98d6-33bce77e276d">
 
 <br><br><br>
-# 💡 **기술적인 도전 및 트러블 슈팅**
+# **기술적인 도전 및 트러블 슈팅**
 
 ### 🔹 Worker Threads를 활용하여 방치형 자동 전투 구현 
 

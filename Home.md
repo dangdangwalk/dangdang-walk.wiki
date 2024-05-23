@@ -103,7 +103,7 @@
 
 <br>
 
-### Git PR history 그래프 복잡성 해결하기
+### Git history 그래프 복잡성 해결하기
 
 ```
 💥 문제 상황

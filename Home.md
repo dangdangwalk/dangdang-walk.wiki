@@ -6,8 +6,16 @@
 <br><br>
 
 # **프로젝트 소개**
+<p>
+ <h3>서비스 탄생 배경<h3/>
+<video>
+  <source src="https://drive.google.com/file/d/1RtHMiSXID8ZcH1U2bXVF2xAmp3yr_8bc/view"></source>
+</video>
 
-### 구성원
+</p>
+
+
+### 팀원 소개
 
 |이름|포지션|Github|
 |------|------|------|

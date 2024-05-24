@@ -120,3 +120,9 @@ private readonly cookieOptions: CookieOptions = {
 
 이 방식을 통해 꼬인 커밋 히스토리를 정리할 수 있습니다.
 ```
+<p align="center">
+  <img width="500" height="600" src="https://github.com/jihwooon/dangdang-walk/assets/68071599/b4155c4e-66ba-441c-b0e5-28cabc2b08c0">
+  <img width="500" height="600" src="https://github.com/jihwooon/dangdang-walk/assets/68071599/5e8712eb-ee8b-45af-a5bb-c8b18357e3ca">
+</p>
+
+<h5 align="center">Git History 복잡성 해결 전 후 비교</h5

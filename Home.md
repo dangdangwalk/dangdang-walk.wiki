@@ -26,21 +26,6 @@
 |황재경|BackEnd|https://github.com/do0ori|
 |안지환|BackEnd|https://github.com/jihwooon|
 
-
-### 주요 키워드
-1. Blue/Green 무중단 배포
-    - AWS EC2 자원은 할당량이 1대 책정됨
-    - 때문에 안정적인 배포를 위해서 무중단 배포를 구축
-    - 롤백과 이력 관리가 쉬운 Blue/Green 무중단 배포 전략을 사용함
-2. Auth 인증/인가
-    - 복잡한 회원 절차를 간소화
-    - 소셜 로그인 Auth 인증/인가 도입
-3. 산책 기능
-    - KaKao Map으로 산책 기능 활용
-    - 유저 위치 정보에 따라 지도 위도/경도 계산
-    - 따라서 유저 산책 경로를 지도로 표시됨
-   <br><br>
-
 # 아키텍쳐
 
 ![아키텍처](https://github.com/jihwooon/dangdang-walk/assets/68071599/96568db5-1ea5-4f4d-a2df-b5eaa432a250)

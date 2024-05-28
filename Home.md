@@ -1,6 +1,6 @@
-# 🔒OAuth 사전 작업
+# 🔒 OAuth 사전 작업
 
-## 🟨[Kakao Developers](https://developers.kakao.com/docs/latest/ko/kakaologin/prerequisite)
+## [🟨 Kakao Developers](https://developers.kakao.com/docs/latest/ko/kakaologin/prerequisite)
 
 1. https://developers.kakao.com/console/app > 애플리케이션 추가하기
 2. 애플리케이션 선택
@@ -20,7 +20,7 @@
 
    추후 인가 코드를 받을 때 [scope](https://developers.kakao.com/docs/latest/ko/kakaologin/common#user-info-kakao-account)와 관련 있다.
 
-## 🟩[Naver Developers](https://developers.naver.com/docs/common/openapiguide/appregister.md#%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%93%B1%EB%A1%9D)
+## [🟩 Naver Developers](https://developers.naver.com/docs/common/openapiguide/appregister.md#%EC%95%A0%ED%94%8C%EB%A6%AC%EC%BC%80%EC%9D%B4%EC%85%98-%EB%93%B1%EB%A1%9D)
 
 1. https://developers.naver.com/apps/#/wizard/register > 약관동의 > 계정 정보 등록 > 애플리케이션 등록
    - 사용 API: 네이버 로그인
@@ -39,7 +39,7 @@
    - 관리자 ID 등록
    - 테스터 ID 등록
 
-## 🟦[Google Cloud Console](https://developers.google.com/identity/protocols/oauth2/web-server?hl=ko#creatingcred)
+## [🟦 Google Cloud Console](https://developers.google.com/identity/protocols/oauth2/web-server?hl=ko#creatingcred)
 
 1. https://console.cloud.google.com > 프로젝트 선택 > 새 프로젝트
 2. 왼쪽 탐색 메뉴 > API 및 서비스

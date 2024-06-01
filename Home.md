@@ -2,7 +2,7 @@
 
 # 👥 팀원
 
-| 이름   | 포지션   | Github                       |
+| 이름   | 포지션   | GitHub                       |
 | ------ | -------- | ---------------------------- |
 | 이길영 | FrontEnd | https://github.com/supremgy  |
 | 이준형 | FrontEnd | https://github.com/goddls123 |

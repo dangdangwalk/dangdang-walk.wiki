@@ -21,7 +21,7 @@
 
 ![walking-flow](https://github.com/jihwooon/dangdang-walk/assets/71831926/bc8c6674-2023-4f56-ab1e-16b16963e0ab)
 
-# 🔒 OAuth 사전 작업
+# 📚 OAuth 사전 작업
 
 ## [🟨 Kakao Developers](https://developers.kakao.com/docs/latest/ko/kakaologin/prerequisite)
 

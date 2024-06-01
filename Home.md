@@ -1,5 +1,26 @@
 ![KDT  웹 풀 사이클 개발 데브코스 우수팀 수상_3팀 댕댕워크](https://github.com/jihwooon/dangdang-walk/assets/71831926/63cb8cc7-4100-480d-b223-81772e6b3d3d)
 
+## 👥 팀원
+
+| 이름   | 포지션   | Github                       |
+| ------ | -------- | ---------------------------- |
+| 이길영 | FrontEnd | https://github.com/supremgy  |
+| 이준형 | FrontEnd | https://github.com/goddls123 |
+| 이민철 | FrontEnd | https://github.com/autroshot |
+| 조안나 | BackEnd  | https://github.com/opehn     |
+| 황재경 | BackEnd  | https://github.com/do0ori    |
+| 안지환 | BackEnd  | https://github.com/jihwooon  |
+
+# 🔄 주요 기능 Sequence Diagram
+
+## 🔒 OAuth 로그인
+
+![OAuth-flow6 drawio](https://github.com/jihwooon/dangdang-walk/assets/71831926/6e01ccf0-b1f5-4484-be6f-b3b613c10547)
+
+## 🚶‍♂️ 산책
+
+![walking-flow](https://github.com/jihwooon/dangdang-walk/assets/71831926/bc8c6674-2023-4f56-ab1e-16b16963e0ab)
+
 # 🔒 OAuth 사전 작업
 
 ## [🟨 Kakao Developers](https://developers.kakao.com/docs/latest/ko/kakaologin/prerequisite)

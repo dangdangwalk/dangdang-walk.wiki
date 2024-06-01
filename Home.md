@@ -2,14 +2,14 @@
 
 # 👥 팀원
 
-| 이름   | 포지션   | GitHub                       |
+| 이름   | 역할     | GitHub                       |
 | ------ | -------- | ---------------------------- |
-| 이길영 | FrontEnd | https://github.com/supremgy  |
-| 이준형 | FrontEnd | https://github.com/goddls123 |
-| 이민철 | FrontEnd | https://github.com/autroshot |
-| 조안나 | BackEnd  | https://github.com/opehn     |
-| 황재경 | BackEnd  | https://github.com/do0ori    |
-| 안지환 | BackEnd  | https://github.com/jihwooon  |
+| 이길영 | Frontend | https://github.com/supremgy  |
+| 이준형 | Frontend | https://github.com/goddls123 |
+| 이민철 | Frontend | https://github.com/autroshot |
+| 조안나 | Backend  | https://github.com/opehn     |
+| 황재경 | Backend  | https://github.com/do0ori    |
+| 안지환 | Backend  | https://github.com/jihwooon  |
 
 # 🔄 주요 기능 Sequence Diagram
 

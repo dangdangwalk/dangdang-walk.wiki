@@ -1,6 +1,7 @@
 ![KDT  웹 풀 사이클 개발 데브코스 우수팀 수상_3팀 댕댕워크](https://github.com/jihwooon/dangdang-walk/assets/71831926/63cb8cc7-4100-480d-b223-81772e6b3d3d)
 
-[![Watch the video](https://img.youtube.com/vi/wcczysMP-lo/maxresdefault.jpg)](https://youtu.be/wcczysMP-lo)
+👉 <a href="https://youtu.be/wcczysMP-lo?si=FqYNWPWIGU9U33Pq"><img alt="youtube" src="https://github.com/dangdangwalk/dangdang-walk/assets/71831926/4ec6e31f-f2dc-460d-b25a-db623d9cbbdc" width="18"> 발표 영상 바로가기</a>
+<br><br>
 
 # 👥 팀원
 
